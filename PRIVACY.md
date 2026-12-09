@@ -5,6 +5,11 @@ _Last updated: 2026-12-09_
 Devotee Match Helper is a browser extension that adds chat windows to devoteematch.com.
 It is an independent project and is not affiliated with, endorsed by, or sponsored by devoteematch.com.
 
+## What it is for
+The extension improves the chat experience on devoteematch.com. It gives you a standard, familiar chat list and
+standard chat windows, as an easier way to read and reply to your conversations than the site's own chat screen.
+It changes how your existing conversations are displayed and does not add any new data collection.
+
 ## Short version
 The extension does not collect, sell, share, or transmit your data to the developer or to any third party.
 It has no servers, no analytics, no ads and no tracking.
